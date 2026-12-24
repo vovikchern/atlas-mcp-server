@@ -59,6 +59,7 @@ EMPLOYEES = [
 def create_database() -> None:
     """Создать файл базы данных и заполнить его учебными данными."""
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    DB_PATH.unlink(missing_ok=True)
     connection = sqlite3.connect(DB_PATH)
     try:
         connection.executescript(SCHEMA_PATH.read_text(encoding="utf-8"))
