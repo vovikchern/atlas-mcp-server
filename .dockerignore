@@ -1,0 +1,9 @@
+.venv/
+.git/
+.zcode/
+__pycache__/
+*.pyc
+.env
+*.db
+handoffs/
+examples/connection_log.txt

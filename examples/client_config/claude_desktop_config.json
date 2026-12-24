@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "atlas": {
+      "command": "C:\\путь\\до\\проекта\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "app.main"],
+      "cwd": "C:\\путь\\до\\проекта"
+    }
+  }
+}

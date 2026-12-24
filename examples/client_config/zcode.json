@@ -1,0 +1,12 @@
+{
+  "mcp": {
+    "servers": {
+      "atlas": {
+        "type": "stdio",
+        "command": "C:\\путь\\до\\проекта\\.venv\\Scripts\\python.exe",
+        "args": ["-m", "app.main"],
+        "cwd": "C:\\путь\\до\\проекта"
+      }
+    }
+  }
+}
